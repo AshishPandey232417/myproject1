@@ -95,7 +95,7 @@ switch(operator) {
     break;
     case '%' : System.out.println(a%b);
     break; 
-    default : System.out.println("wrong operator");
+    default : System.out.println("wrong operatoriiiii");
 }
 }
 }
